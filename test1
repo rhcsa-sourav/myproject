@@ -1,0 +1,5 @@
+---
+# test.yml
+message: "Git repository is working and YAML file loaded successfully!"
+status: "ok"
+timestamp: "{{ lookup('pipe','date +%Y-%m-%dT%H:%M:%S') }}"
